@@ -89,5 +89,3 @@ footer {
 
 </body>
 </html>
-[portfolio.html](https://github.com/user-attachments/files/26304415/portfolio.html)
-# index.html
